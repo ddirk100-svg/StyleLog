@@ -4,6 +4,8 @@
     <script>if(window.location.hostname.includes('alpha')){document.write('<meta name="robots" content="noindex,nofollow">');}</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="StyleLog에 가입하고 착장과 날씨를 함께 기록해 보세요. 비슷한 날, 내가 입었던 코디를 다시 찾을 수 있습니다.">
+    <link rel="canonical" href="https://www.stylelog.co.kr/signup.html">
     <link rel="preconnect" href="https://cdn.tailwindcss.com">
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-4JCJ9BQ674"></script>
@@ -42,7 +44,7 @@
         <!-- Header: 로그인과 동일 -->
         <header class="bg-white/95 backdrop-blur-md border-b border-gray-100">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 flex justify-between items-center h-16">
-                <a href="landing.html" class="flex items-center">
+                <a href="/" class="flex items-center">
                     <img src="img/StyleLog_logo(Eng).png" alt="StyleLog" class="h-10 w-auto" width="120" height="40" loading="eager" decoding="async">
                 </a>
                 <div class="flex gap-3">
@@ -113,7 +115,7 @@
                 </div>
 
                 <p class="text-center text-sm text-gray-500 mt-8">
-                    <a href="landing.html" class="text-deep-600 hover:underline">← 랜딩으로 돌아가기</a>
+                    <a href="/" class="text-deep-600 hover:underline">← 랜딩으로 돌아가기</a>
                 </p>
             </div>
         </main>
@@ -224,7 +226,9 @@
                     throw new Error('User already registered');
                 }
 
-                if (typeof gtag === 'function') gtag('event', 'sign_up');
+                if (typeof gtag === 'function') {
+                    gtag('event', 'sign_up', { method: 'email' });
+                }
 
                 successMessage.innerHTML = `
                     <strong>회원가입이 완료되었습니다! 🎉</strong><br><br>

@@ -1,6 +1,6 @@
 # 스타일로그 — 지금 서비스가 하는 일
 
-하루 코디를 남기고, 날씨와 상황으로 다시 찾는 기록 앱이다. 버전 표기는 `scripts/config.js`의 `APP_VERSION` (현재 **5.0V**).
+하루 코디를 남기고, 날씨와 상황으로 다시 찾는 기록 앱이다. 버전 표기는 `scripts/config.js`의 `APP_VERSION` (현재 **5.4.2V**).
 
 전략·Phase·Notion 티켓 연결은 [ROADMAP.md](ROADMAP.md).
 

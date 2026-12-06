@@ -38,12 +38,22 @@
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }
       ]
+    },
+    {
+      "source": "/legal/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
     }
   ],
   "redirects": [
     { "source": "/index.html", "has": [{ "type": "host", "value": "alpha.stylelog.co.kr" }], "destination": "/home.html", "permanent": false },
-    { "source": "/index.html", "has": [{ "type": "host", "value": "stylelog.co.kr" }], "destination": "/home.html", "permanent": false },
-    { "source": "/index.html", "has": [{ "type": "host", "value": "www.stylelog.co.kr" }], "destination": "/home.html", "permanent": false },
+    { "source": "/index.html", "has": [{ "type": "host", "value": "stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/", "permanent": true },
+    { "source": "/index.html", "has": [{ "type": "host", "value": "www.stylelog.co.kr" }], "destination": "/", "permanent": true },
+    { "source": "/landing.html", "has": [{ "type": "host", "value": "stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/", "permanent": true },
+    { "source": "/landing.html", "has": [{ "type": "host", "value": "www.stylelog.co.kr" }], "destination": "/", "permanent": true },
+    { "source": "/", "has": [{ "type": "host", "value": "stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/", "permanent": true },
+    { "source": "/:path*", "has": [{ "type": "host", "value": "stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/:path*", "permanent": true },
     { "source": "/favicon.ico", "destination": "/img/StyleLog_logo%28favicon%29.png", "permanent": false },
 
     { "source": "/backfill-thumb.html", "has": [{ "type": "host", "value": "admin.alpha.stylelog.co.kr" }], "destination": "https://alpha.stylelog.co.kr/backfill-thumb.html", "permanent": false },
@@ -64,23 +74,23 @@
     { "source": "/privacy.html", "has": [{ "type": "host", "value": "admin.alpha.stylelog.co.kr" }], "destination": "https://alpha.stylelog.co.kr/privacy.html", "permanent": false },
     { "source": "/write.html", "has": [{ "type": "host", "value": "admin.alpha.stylelog.co.kr" }], "destination": "https://alpha.stylelog.co.kr/write.html", "permanent": false },
 
-    { "source": "/backfill-thumb.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/backfill-thumb.html", "permanent": false },
-    { "source": "/debug.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/debug.html", "permanent": false },
-    { "source": "/detail.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/detail.html", "permanent": false },
-    { "source": "/edit-profile.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/edit-profile.html", "permanent": false },
-    { "source": "/home.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/home.html", "permanent": false },
-    { "source": "/inquiry.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/inquiry.html", "permanent": false },
-    { "source": "/inquiry-write.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/inquiry-write.html", "permanent": false },
-    { "source": "/landing.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/landing.html", "permanent": false },
-    { "source": "/login.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/login.html", "permanent": false },
-    { "source": "/mypage.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/mypage.html", "permanent": false },
-    { "source": "/wardrobe.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/wardrobe.html", "permanent": false },
-    { "source": "/combinations.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/combinations.html", "permanent": false },
-    { "source": "/assistant.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/assistant.html", "permanent": false },
-    { "source": "/signup.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/signup.html", "permanent": false },
-    { "source": "/terms.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/terms.html", "permanent": false },
-    { "source": "/privacy.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/privacy.html", "permanent": false },
-    { "source": "/write.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://stylelog.co.kr/write.html", "permanent": false }
+    { "source": "/backfill-thumb.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/backfill-thumb.html", "permanent": false },
+    { "source": "/debug.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/debug.html", "permanent": false },
+    { "source": "/detail.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/detail.html", "permanent": false },
+    { "source": "/edit-profile.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/edit-profile.html", "permanent": false },
+    { "source": "/home.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/home.html", "permanent": false },
+    { "source": "/inquiry.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/inquiry.html", "permanent": false },
+    { "source": "/inquiry-write.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/inquiry-write.html", "permanent": false },
+    { "source": "/landing.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/", "permanent": false },
+    { "source": "/login.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/login.html", "permanent": false },
+    { "source": "/mypage.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/mypage.html", "permanent": false },
+    { "source": "/wardrobe.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/wardrobe.html", "permanent": false },
+    { "source": "/combinations.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/combinations.html", "permanent": false },
+    { "source": "/assistant.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/assistant.html", "permanent": false },
+    { "source": "/signup.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/signup.html", "permanent": false },
+    { "source": "/terms.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/terms.html", "permanent": false },
+    { "source": "/privacy.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/privacy.html", "permanent": false },
+    { "source": "/write.html", "has": [{ "type": "host", "value": "admin.stylelog.co.kr" }], "destination": "https://www.stylelog.co.kr/write.html", "permanent": false }
   ],
   "rewrites": [
     { "source": "/robots.txt", "destination": "/api/robots" },

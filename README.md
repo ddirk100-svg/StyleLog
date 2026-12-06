@@ -6,7 +6,7 @@
 
 스타일로그는 일상의 패션 선택을 기록하고, 날씨와 상황에 맞는 스타일을 찾아갈 수 있도록 돕는 서비스입니다.
 
-**기획 구조:** 전략(사업기획안) → 로드맵(Phase) → 버전 프로젝트 → 기능 티켓(Notion DB). 로컬 요약은 [docs/ROADMAP.md](docs/ROADMAP.md), Notion 허브는 [StyleLog 작업 구조](https://app.notion.com/p/413d7b163117819889b3ed9655de1c28). **현재 앱 버전 4.1V** — 레퍼런스 UI 제거, 추천·조합은 3.0과 동일. **5.0** AI: [docs/AI_ASSISTANT.md](docs/AI_ASSISTANT.md).
+**기획 구조:** 전략(사업기획안) → 로드맵(Phase) → 버전 프로젝트 → 기능 티켓(Notion DB). 로컬 요약은 [docs/ROADMAP.md](docs/ROADMAP.md), Notion 허브는 [StyleLog 작업 구조](https://app.notion.com/p/413d7b163117819889b3ed9655de1c28). **현재 앱 버전 5.4.2V**. **5.0** AI: [docs/AI_ASSISTANT.md](docs/AI_ASSISTANT.md).
 
 ### v3.0 기능 (v2.3·이전 릴리스 포함)
 - ✅ **추천**: 맞춤 모드에서 즐겨찾기·같은 날씨 상태 우선 정렬, 오늘 입을 만한 조합 제안
@@ -16,7 +16,7 @@
 - ✅ **내 옷장**: 마이페이지에서 품목 집계·이름 변경·옷장에서 빼기/복원, 홈 착장 이력 필터
 - ✅ **착장 품목**: 구분별 품목 저장·작성·상세, 홈 **착장 필터**(구분→품목 depth)
 - ✅ **고객센터**: 1:1 문의(`support_inquiries`), 문의내역·답변 표시, FAQ(인앱 HTML)
-- ✅ **마이페이지**: 하단 앱 버전 표시 (`config.js`의 `APP_VERSION`, 현재 **4.1V**)
+- ✅ **마이페이지**: 하단 앱 버전 표시 (`config.js`의 `APP_VERSION`, 현재 **5.4.2V**)
 - ✅ 착장 기록 CRUD (사진, 날짜, 메모, 즐겨찾기)
 - ✅ 홈 화면: 연도 선택 + 일별 리스트
 - ✅ **날씨 필터**: 최저/최고 슬라이더 + 드롭다운(오늘/전체/커스텀)

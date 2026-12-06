@@ -2959,6 +2959,20 @@ async function handleSubmit() {
             delete result.__stylelogLogKindDropped;
         }
 
+        if (!isEditMode && typeof gtag === 'function' && userId) {
+            try {
+                const { count, error: countErr } = await supabaseClient
+                    .from('style_logs')
+                    .select('*', { count: 'exact', head: true })
+                    .eq('user_id', userId);
+                if (!countErr && count === 1) {
+                    gtag('event', 'first_outfit_log', { source: 'write_page' });
+                }
+            } catch (_) {
+                /* analytics only */
+            }
+        }
+
         await showAlert(doneMsg);
 
         // 상세 페이지로 이동 (약간의 지연을 주어 DB 반영 시간 확보)

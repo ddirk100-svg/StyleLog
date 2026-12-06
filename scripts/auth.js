@@ -62,7 +62,7 @@ async function logout() {
         if (error) throw error;
         
         debugLog('✅ 로그아웃 성공');
-        window.location.href = 'landing.html';
+        window.location.href = '/';
     } catch (error) {
         console.error('❌ 로그아웃 오류:', error);
         if (typeof showAlert === 'function') showAlert('로그아웃에 실패했습니다.');

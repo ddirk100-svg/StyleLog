@@ -2,7 +2,7 @@
 
 한 줄: **거울샷 한 장 + 가벼운 태그로 기록을 쌓고, 날씨·상황·옷으로 다시 꺼낸 뒤, 나중에 추천·말로 고르기까지 간다.**
 
-코드 버전은 `scripts/config.js`의 `APP_VERSION` (현재 **5.0V**). 배포·DB는 [WORKFLOW_GUIDE.md](WORKFLOW_GUIDE.md).
+코드 버전은 `scripts/config.js`의 `APP_VERSION` (현재 **5.4.2V**). 배포·DB는 [WORKFLOW_GUIDE.md](WORKFLOW_GUIDE.md).
 
 ## 버전 번호 규칙
 
@@ -79,6 +79,7 @@
 | 3.0V | [3.0V 프로젝트](https://app.notion.com/p/413d7b163117813dbea4cd9a13133616) | 추천 4티켓 **완료** |
 | 4.0V | [4.0V 프로젝트](https://app.notion.com/p/413d7b16311781ba81c5d715b27ad4e7) | PRD v3 단일 테이블 **완료** |
 | 5.0V | [5.0V 프로젝트](https://app.notion.com/p/413d7b16311781ea92edded39df1bc36) | |
+| 5.4.2V | 검색 노출은 소개 페이지로 모음 | 앱 화면 noindex, 대표 주소 www, 공유 미리보기 |
 
 2.0V~2.2V 완료 내역은 티켓 DB에서 `버전` + `상태=완료`로 본다. 제품 설명은 [PRODUCT.md](PRODUCT.md).
 

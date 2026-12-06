@@ -31,7 +31,7 @@
     const { data } = await supabaseClient.auth.getSession();
     const access = data?.session?.access_token;
     if (!access) {
-      window.location.href = 'landing.html';
+      window.location.href = '/';
       return null;
     }
 
